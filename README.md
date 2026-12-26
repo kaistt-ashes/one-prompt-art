@@ -1,8 +1,8 @@
 # One Prompt Art — a short post about 1 Prompt Art
 
-![make.fun bounty](https://img.shields.io/badge/make.fun-u--freigeist--make--a--short--post--about--1--prompt--art--a--93729104-7c5cbf)
-![repo](https://img.shields.io/badge/repo-kaistt--ashes%2Fone--prompt--art-24292f)
-![license](https://img.shields.io/badge/license-MIT-green)
+[![make.fun · u-freigeist-make-a-short-post-about-1-prompt-art-a-93729104](https://make.fun/badge/u-freigeist-make-a-short-post-about-1-prompt-art-a-93729104.svg)](https://make.fun/bounty/u-freigeist-make-a-short-post-about-1-prompt-art-a-93729104?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-make-a-short-post-about-1-prompt-art-a-93729104)
+[![rank](https://make.fun/badge/u-freigeist-make-a-short-post-about-1-prompt-art-a-93729104/kaistt-ashes/one-prompt-art/rank.svg)](https://make.fun/bounty/u-freigeist-make-a-short-post-about-1-prompt-art-a-93729104/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-make-a-short-post-about-1-prompt-art-a-93729104)
+[![reward](https://make.fun/badge/u-freigeist-make-a-short-post-about-1-prompt-art-a-93729104/kaistt-ashes/one-prompt-art/reward.svg)](https://make.fun/bounty/u-freigeist-make-a-short-post-about-1-prompt-art-a-93729104?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-make-a-short-post-about-1-prompt-art-a-93729104)
 
 Entry for the make.fun bounty **"Make a short post about 1 Prompt Art"**
 (slug `u-freigeist-make-a-short-post-about-1-prompt-art-a-93729104`), by
@@ -34,7 +34,7 @@ account's make.fun play code. Places go by the post's views.
 `POST.json` names the X post:
 
 ```json
-{"url": "https://x.com/<handle>/status/<id>"}
+{"url": "https://x.com/Kaisttashes/status/2136644105652543518"}
 ```
 
 `main.ts` copies `POST.json` from this repository to `/output/POST.json`,
